@@ -32,27 +32,37 @@
 :host::before {
   background-image:
     radial-gradient(circle, rgba(255, 255, 255, 0.9) 0 1px, transparent 1.5px),
-    radial-gradient(circle, rgba(255, 148, 201, 0.75) 0 1px, transparent 1.5px);
-  background-position: 24px 38px, 82px 118px;
-  background-size: 148px 148px, 210px 210px;
-  opacity: 0.34;
+    radial-gradient(circle, rgba(255, 197, 221, 0.82) 0 1.2px, transparent 2px),
+    radial-gradient(circle, rgba(194, 151, 255, 0.68) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.55) 0 0.8px, transparent 1.4px);
+  background-position: 24px 38px, 82px 118px, 145px 54px, 40px 170px;
+  background-size: 148px 148px, 210px 210px, 264px 264px, 96px 96px;
+  opacity: 0.52;
   mask-image: linear-gradient(to bottom, black 0%, transparent 85%);
   animation: twinkle 4s ease-in-out infinite alternate;
 }
 
 :host::after {
   background:
-    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.7) 48%, transparent 50%) 11% 18% / 18px 18px no-repeat,
-    linear-gradient(45deg, transparent 46%, rgba(255, 148, 201, 0.8) 48%, transparent 50%) 86% 12% / 24px 24px no-repeat,
-    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.65) 48%, transparent 50%) 92% 54% / 16px 16px no-repeat,
-    linear-gradient(45deg, transparent 46%, rgba(255, 105, 180, 0.9) 48%, transparent 50%) 18% 72% / 20px 20px no-repeat;
-  opacity: 0.6;
+    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.78) 48%, transparent 50%) 11% 18% / 18px 18px no-repeat,
+    linear-gradient(45deg, transparent 46%, rgba(255, 148, 201, 0.9) 48%, transparent 50%) 86% 12% / 24px 24px no-repeat,
+    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.72) 48%, transparent 50%) 92% 54% / 16px 16px no-repeat,
+    linear-gradient(45deg, transparent 46%, rgba(255, 105, 180, 0.95) 48%, transparent 50%) 18% 72% / 20px 20px no-repeat,
+    linear-gradient(135deg, transparent 46%, rgba(255, 197, 221, 0.85) 48%, transparent 50%) 38% 9% / 13px 13px no-repeat,
+    linear-gradient(45deg, transparent 46%, rgba(194, 151, 255, 0.82) 48%, transparent 50%) 63% 28% / 22px 22px no-repeat,
+    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.7) 48%, transparent 50%) 76% 68% / 14px 14px no-repeat,
+    linear-gradient(45deg, transparent 46%, rgba(255, 148, 201, 0.78) 48%, transparent 50%) 28% 88% / 17px 17px no-repeat,
+    linear-gradient(135deg, transparent 46%, rgba(255, 255, 255, 0.65) 48%, transparent 50%) 52% 76% / 11px 11px no-repeat,
+    linear-gradient(45deg, transparent 46%, rgba(194, 151, 255, 0.75) 48%, transparent 50%) 8% 48% / 19px 19px no-repeat,
+    linear-gradient(135deg, transparent 46%, rgba(255, 197, 221, 0.72) 48%, transparent 50%) 96% 84% / 21px 21px no-repeat,
+    radial-gradient(circle, rgba(255, 255, 255, 0.85) 0 1px, transparent 2px) 0 0 / 73px 73px;
+  opacity: 0.78;
   animation: sparkle-drift 6s ease-in-out infinite alternate;
 }
 
 @keyframes twinkle {
-  0%, 35% { opacity: 0.18; }
-  65%, 100% { opacity: 0.42; }
+  0%, 35% { opacity: 0.38; }
+  65%, 100% { opacity: 0.68; }
 }
 
 @keyframes sparkle-drift {
